@@ -1,0 +1,20 @@
+# Private API credentials
+config/gemini.php
+config/woocommerce.php
+
+# Local database configuration
+config/database.php
+
+# Environment files
+.env
+.env.*
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
